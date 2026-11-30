@@ -22,7 +22,7 @@ jobs:
           - { python-version: "3.14", django: "6.1", cms: "5.1" }
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
