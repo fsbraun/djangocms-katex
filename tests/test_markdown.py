@@ -25,7 +25,9 @@ def test_display_formula_in_brackets():
     assert render("Before\n\\[\na &= b \\\\[1em]\n[c \\\\]\n\\]\nAfter") == (
         f"<p>Before</p>\n{DISPLAY}a &amp;= b \\\\[1em]\n[c \\\\]</div>\n<p>After</p>"
     )
-    assert render("- item\n\n    \\[\n    z_1\n    \\]") == f"<ul>\n<li>\n<p>item</p>\n{DISPLAY}z_1</div>\n</li>\n</ul>"
+    assert (
+        render("- item\n\n    \\[\n    z_1\n    \\]") == f"<ul>\n<li>\n<p>item</p>\n{DISPLAY}z_1</div>\n</li>\n</ul>"
+    )
 
 
 def test_escaped_brackets_in_text():
